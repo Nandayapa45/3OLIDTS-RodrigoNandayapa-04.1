@@ -1,0 +1,7 @@
+Nombres: Rodrigo
+Apellidos: Andres
+Edad: 45 anios
+Estatura: 1.77
+Telefono: 128301
+Genero: Hombre
+
